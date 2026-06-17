@@ -4,7 +4,7 @@ import time
 
 WIDTH = 30
 HEIGHT = 20
-
+ 
 
 def main(stdscr):
     curses.curs_set(0)
